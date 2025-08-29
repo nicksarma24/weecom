@@ -1,0 +1,96 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+/* App layout */
+.app-root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  color: #111111;
+}
+.app-header {
+  border-bottom: 1px solid #e5e7eb;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+}
+.app-title {
+  margin: 0;
+  font-size: 20px;
+}
+.app-main {
+  flex: 1;
+  padding: 20px;
+}
+
+/* Panel */
+.panel {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+}
+.panel-header {
+  padding: 14px 16px;
+  border-bottom: 1px solid #e5e7eb;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+}
+.panel-body {
+  padding: 16px;
+}
+
+/* Inputs and buttons */
+.input {
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  color: #111111;
+  padding: 8px 10px;
+  border-radius: 8px;
+}
+.select {
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  color: #111111;
+  padding: 8px 10px;
+  border-radius: 8px;
+}
+.btn {
+  border: 1px solid #d1d5db;
+  background: #2563eb;
+  color: #ffffff;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.btn.secondary { background: #f3f4f6; color: #111111; }
+.btn.danger { background: #ef4444; color: #ffffff; }
+.btn:disabled { opacity: .7; cursor: not-allowed; }
+
+/* Table */
+.table { width: 100%; border-collapse: collapse; }
+.table th, .table td { padding: 10px 12px; border-bottom: 1px solid #e5e7eb; text-align: left; }
+.table th { color: #374151; font-weight: 600; }
+.table tr:hover td { background: #f9fafb; }
+
+/* Grid helpers */
+.row { display: flex; gap: 10px; align-items: center; }
+.grow { flex: 1; }
+.spacer { flex: 1; }
+
+/* Dialog */
+.backdrop { position: fixed; inset: 0; background: rgba(0,0,0,.4); display: flex; align-items: center; justify-content: center; }
+.dialog { width: 100%; max-width: 520px; background: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; }
+.dialog-header { padding: 14px 16px; border-bottom: 1px solid #e5e7eb; font-weight: 600; }
+.dialog-body { padding: 16px; display: grid; gap: 10px; }
+.dialog-footer { padding: 12px 16px; border-top: 1px solid #e5e7eb; display: flex; gap: 10px; justify-content: flex-end; }
+
+/* Helper */
+.muted { color: #6b7280; }
